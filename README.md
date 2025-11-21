@@ -1,2 +1,2 @@
-# TO-DO-APP
-To Do App with date &amp; time.
+# react-project
+This project help for understanding react, node, next, express
